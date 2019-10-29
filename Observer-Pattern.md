@@ -1,5 +1,5 @@
 0. 여기서 만드는것
-![](Design-patterns/img/Weather Station.png)
+![](https://github.com/chwyym/Design-patterns/img/Weather Station.png)
 
 1. Observer Pattern을 사용하지 않은 예
 `public class WeatherData {
@@ -29,7 +29,7 @@
 좀 더 전문적으로 말하면, 옵저버패턴은 한 객체의 상태가 바뀌면 그 객체에 의존하는 다른 객체들한테 연락이 가고 자동으로 내용이 갱신되는 방식으로 일대다 의존성을 정의한다.
 
 3. Observer Pattern : Class Diagram
-![](Design-patterns/img/observerClassDiagram.png)
+![](https://github.com/chwyym/Design-patterns/img/observerClassDiagram.png)
 
 4. 느슨한 결합(Loose Coupling)
 두 객체가 느슨하게 결합되어 있다는 것은, 그 둘이 상호작용을 하긴 하지만 서로에 대해 잘 모른다는 것을 의미.
