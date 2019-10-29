@@ -1,7 +1,7 @@
-0. 여기서 만드는것
+## 0. 여기서 만드는것
 ![](https://github.com/chwyym/Design-patterns/blob/master/img/Weather%20Station.png)
 
-1. Observer Pattern을 사용하지 않은 예
+## 1. Observer Pattern을 사용하지 않은 예
 
 ```
 public class WeatherData {
@@ -19,9 +19,9 @@ public class WeatherData {
 ```
 
 
-위 코드의 문제점은 currentConditionsDisplay, statisticsDisplay, forecastDisplay에서 볼 수 있듯이 구체적인 구현에 맞춰서 코딩했기 때문에 프로그램을 고치지 않고는 다른 디스플레이 항목을 추가/제거할 수 없다. 
+ 위 코드의 문제점은 currentConditionsDisplay, statisticsDisplay, forecastDisplay에서 볼 수 있듯이 구체적인 구현에 맞춰서 코딩했기 때문에 프로그램을 고치지 않고는 다른 디스플레이 항목을 추가/제거할 수 없다. 
 
-2. Observer Pattern?
+## 2. Observer Pattern?
 출판사 + 구독자 = 옵저버패턴
 출판사를 주제(subject), 구독자를 옵저버(observer)라고 부른다는 것만 외우자.
 
@@ -32,15 +32,15 @@ public class WeatherData {
 
 좀 더 전문적으로 말하면, 옵저버패턴은 한 객체의 상태가 바뀌면 그 객체에 의존하는 다른 객체들한테 연락이 가고 자동으로 내용이 갱신되는 방식으로 일대다 의존성을 정의한다.
 
-3. Observer Pattern : Class Diagram
+## 3. Observer Pattern : Class Diagram
 ![](https://github.com/chwyym/Design-patterns/blob/master/img/observerClassDiagram.png)
 
-4. 느슨한 결합(Loose Coupling)
+## 4. 느슨한 결합(Loose Coupling)
 두 객체가 느슨하게 결합되어 있다는 것은, 그 둘이 상호작용을 하긴 하지만 서로에 대해 잘 모른다는 것을 의미.
 옵저버 패턴에서는 주제와 옵저버가 느슨하게 결합되어 있는 객체 디자인을 제공.
 
-5. Code Level Analysis
-1) Subject Object
+## 5. Code Level Analysis
+### 1) Subject Object
 ```
 package observer;
 
@@ -91,7 +91,7 @@ public class WeatherData implements Subject { // 여기에서 볼 수 있듯이 
 }
 ```
 
-2) Observer Object 
+### 2) Observer Object 
 ```
 package observer;
 
@@ -119,14 +119,14 @@ public class CurrentConditionsDisplay implements Observer, DisplayElement {
 }
 ```
 
-6. 자바 내장 옵저버 객체
-1) 사용
+## 6. 자바 내장 옵저버 객체
+### 1) 사용
 자바에 내장된 옵저버 패턴은 위에서 구현한 것과는 다르게 작동한다. 가장 큰 차이점은 주제객체에서 Observable 클래스를 확장하면서 addObserver, deleteObserver, notifyObservers 같은 메소드를 상속받는다. java.util.Observer를 호출해서 사용할 수 있다.
 
-2) 단점
+### 2) 단점
 a. Observable이 클래스이기 때문에 서브클래스를 만들어야하며, 그래서 재사용성에 제약이 생기게 된다.
 b. Observable 인터페이스라는 것이 없기 때문에 자바에 내장된 Observer API하고 잘 맞는 클래스를 직접 구현하는 것이 불가능하다.
 c. Observable 클래스의 핵심 메소드를 외부에서 호출할 수 없다.
 
-7. 결론
+## 7. 결론
 java 내장 객체보다는 만들어서 쓰는게 좋다 
