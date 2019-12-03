@@ -20,5 +20,5 @@
 [12. Compound Pattern(채한움)](https://github.com/chwyym/Design-patterns/wiki/12.-Compound-Pattern)<br>
 
 **12/3 (화, 20:00~21:30)**<br>
-10. State Pattern(채한움)<br>
-14. Etc Patterns(윤영민)
+[10. State Pattern(채한움)](https://github.com/chwyym/Design-patterns/wiki/13.-State-Pattern)<br>
+[14. Etc Patterns(윤영민)](https://github.com/chwyym/Design-patterns/wiki/14.-Etc-Patterns)
